@@ -22,6 +22,12 @@
 
 ## Paso 2 · El cambio
 - La regla que he puesto o cambiado (cópiala):
+>  iifname $VPN oifname $DMZ ip saddr $ENOLOGA ip daddr $TIENDA tcp dport 80 accept comment "Defensa, paso 2"        
 - En qué tabla y cadena, y por qué ahí:
+> En forward
 - Lo que sale en la comprobación:
-- Pruebas del comprobador que cambian, y por qué:
+> root@enologa:/# curl -s --max-time 3 http://172.16.20.10:80
+> Tienda online de Bodegas Atlantico · producto 
+
+- Pruebas del comprobador que cambian, y por que:
+> Lo unico que habia cambiado eran los fallos que estaban en rojo, y ya esta arregla (del paso 1)
